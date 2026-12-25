@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<meta name="description" content="خسرو افروز — مرکز پژوهش، فناوری و هوش مصنوعی"/>
+<meta name="theme-color" content="#0B0F1A"/>
+<title>خسرو افروز | KHOSROU AFROOZ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+<link rel="manifest" href="manifest.webmanifest"/>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{font-size:16px;scroll-behavior:smooth}
+body{font-family:Vazirmatn,Tahoma,system-ui,sans-serif;background:#0B0F1A;color:#F1F5F9;line-height:1.7;min-height:100vh}
+a{color:#3B82F6;text-decoration:none}
+.site-header{position:sticky;top:0;z-index:100;height:64px;background:rgba(11,15,26,.85);backdrop-filter:blur(12px);border-bottom:1px solid #1E293B}
+.header-inner{display:flex;align-items:center;justify-content:space-between;height:100%;max-width:1200px;margin-inline:auto;padding-inline:1rem}
+.logo{display:flex;align-items:center;gap:.75rem;font-weight:700;font-size:1.125rem;color:#F1F5F9}
+.logo-mark{width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,#8B5CF6,#3B82F6);display:grid;place-items:center;font-weight:800;color:#fff}
+.nav-desktop{display:none;gap:.25rem}
+.nav-link{padding:.5rem .75rem;border-radius:6px;color:#CBD5E1;font-size:.875rem;font-weight:500}
+.nav-link:hover,.nav-link.active{color:#F1F5F9;background:#1E293B}
+.lang-btn{padding:.5rem .75rem;border-radius:6px;border:1px solid #334155;color:#CBD5E1;font-size:.875rem;background:none;cursor:pointer}
+.menu-toggle{display:flex;width:40px;height:40px;border-radius:6px;color:#F1F5F9;background:none;border:none;cursor:pointer;align-items:center;justify-content:center}
+.mobile-nav{display:none;position:fixed;inset:64px 0 0 0;background:#0B0F1A;z-index:99;padding:1.5rem 1rem;flex-direction:column;gap:.5rem}
+.mobile-nav.open{display:flex}
+.hero{padding:4rem 1rem 3rem;text-align:center}
+.hero-badge{display:inline-flex;gap:.5rem;padding:.25rem .75rem;border-radius:9999px;background:rgba(139,92,246,.15);border:1px solid rgba(139,92,246,.3);color:#A78BFA;font-size:.875rem;margin-bottom:1.5rem}
+.hero h1{font-size:clamp(1.75rem,5vw,2.75rem);margin-bottom:1rem;background:linear-gradient(135deg,#F1F5F9 30%,#A78BFA);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.hero-desc{max-width:560px;margin:0 auto 2rem;font-size:1.125rem;color:#94A3B8}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;justify-content:center}
+.btn{display:inline-flex;align-items:center;padding:.75rem 1.25rem;border-radius:10px;font-weight:600;font-size:.875rem;cursor:pointer;border:none}
+.btn-primary{background:linear-gradient(135deg,#8B5CF6,#3B82F6);color:#fff}
+.btn-secondary{background:#1E293B;color:#F1F5F9;border:1px solid #334155}
+.section{padding:3rem 1rem}
+.container{max-width:1200px;margin:0 auto}
+.section-header{text-align:center;margin-bottom:2.5rem}
+.cards-grid{display:grid;grid-template-columns:1fr;gap:1rem}
+.card{background:#1A2332;border:1px solid #1E293B;border-radius:16px;padding:1.5rem}
+.card-icon{width:48px;height:48px;border-radius:10px;background:rgba(139,92,246,.12);display:grid;place-items:center;margin-bottom:1rem;color:#8B5CF6;font-size:1.25rem}
+.card h3{margin-bottom:.5rem}
+.card p{font-size:.875rem;color:#94A3B8;margin:0}
+.badge{display:inline-flex;padding:2px 8px;border-radius:9999px;font-size:.75rem;font-weight:600;margin-top:.75rem}
+.badge-demo{background:rgba(245,158,11,.15);color:#F59E0B}
+.badge-soon{background:rgba(59,130,246,.15);color:#3B82F6}
+.site-footer{border-top:1px solid #1E293B;padding:2.5rem 1rem 1.5rem;margin-top:4rem}
+.footer-bottom{text-align:center;font-size:.875rem;color:#94A3B8}
+@media(min-width:768px){.nav-desktop{display:flex}.menu-toggle{display:none}.cards-grid{grid-template-columns:repeat(3,1fr)}}
+</style>
+</head>
+<body>
+<header class="site-header">
+<div class="header-inner">
+<a href="./" class="logo"><span class="logo-mark">خ</span><span id="siteName">خسرو افروز</span></a>
+<nav class="nav-desktop">
+<a href="./" class="nav-link">خانه</a>
+<a href="about/" class="nav-link">درباره ما</a>
+</nav>
+<div class="header-actions">
+<button id="lang-toggle" class="lang-btn" type="button">EN</button>
+<button id="menu-toggle" class="menu-toggle" type="button" aria-label="منو">
+<svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+</button>
+</div>
+</div>
+</header>
+<nav id="mobile-nav" class="mobile-nav">
+<a href="./" class="nav-link">خانه</a>
+<a href="about/" class="nav-link">درباره ما</a>
+</nav>
+<main>
+<section class="hero">
+<div class="container">
+<div class="hero-badge"><span>●</span> <span id="badge">نسخه اولیه — در حال توسعه</span></div>
+<h1 id="heroTitle">مرکز یکپارچه دانش و فناوری</h1>
+<p class="hero-desc" id="heroDesc">پلتفرم خسرو افروز؛ فضایی برای پژوهش، ابزارهای هوشمند، دانش دیجیتال و خدمات کاربردی اینترنتی.</p>
+<div class="hero-actions">
+<a href="#features" class="btn btn-primary" id="cta1">شروع کاوش</a>
+<a href="about/" class="btn btn-secondary" id="cta2">درباره پلتفرم</a>
+</div>
+</div>
+</section>
+<section id="features" class="section">
+<div class="container">
+<div class="section-header">
+<h2 id="secTitle">امکانات اصلی</h2>
+<p id="secDesc" style="color:#94A3B8">بخش‌های کلیدی پلتفرم که به‌صورت ماژولار طراحی شده‌اند.</p>
+</div>
+<div class="cards-grid">
+<article class="card"><div class="card-icon">📚</div><h3 id="c1t">مرکز پژوهش</h3><p id="c1d">دسترسی به منابع تحقیقاتی، مقالات و ابزارهای تحلیل اطلاعات.</p><span class="badge badge-soon">به‌زودی</span></article>
+<article class="card"><div class="card-icon">✨</div><h3 id="c2t">ابزارهای هوش مصنوعی</h3><p id="c2d">مجموعه‌ای از ابزارهای هوشمند برای کمک به پژوهش و تولید محتوا.</p><span class="badge badge-demo">نمایشی</span></article>
+<article class="card"><div class="card-icon">⚙️</div><h3 id="c3t">ابزارهای کاربردی</h3><p id="c3d">ابزارهای اینترنتی مفید برای کارهای روزمره و حرفه‌ای.</p><span class="badge badge-soon">به‌زودی</span></article>
+</div>
+</div>
+</section>
+</main>
+<footer class="site-footer"><div class="container"><div class="footer-bottom"><p id="copy">© ۱۴۰۴ خسرو افروز. تمامی حقوق محفوظ است.</p></div></div></footer>
+<script>
+const T={fa:{siteName:"خسرو افروز",badge:"نسخه اولیه — در حال توسعه",heroTitle:"مرکز یکپارچه دانش و فناوری",heroDesc:"پلتفرم خسرو افروز؛ فضایی برای پژوهش، ابزارهای هوشمند، دانش دیجیتال و خدمات کاربردی اینترنتی.",cta1:"شروع کاوش",cta2:"درباره پلتفرم",secTitle:"امکانات اصلی",secDesc:"بخش‌های کلیدی پلتفرم که به‌صورت ماژولار طراحی شده‌اند.",c1t:"مرکز پژوهش",c1d:"دسترسی به منابع تحقیقاتی، مقالات و ابزارهای تحلیل اطلاعات.",c2t:"ابزارهای هوش مصنوعی",c2d:"مجموعه‌ای از ابزارهای هوشمند برای کمک به پژوهش و تولید محتوا.",c3t:"ابزارهای کاربردی",c3d:"ابزارهای اینترنتی مفید برای کارهای روزمره و حرفه‌ای.",copy:"© ۱۴۰۴ خسرو افروز. تمامی حقوق محفوظ است."},en:{siteName:"Khosrou Afrooz",badge:"Early Version — Under Development",heroTitle:"Unified Knowledge & Technology Hub",heroDesc:"Khosrou Afrooz platform: a space for research, intelligent tools, digital knowledge, and practical internet services.",cta1:"Start Exploring",cta2:"About the Platform",secTitle:"Core Features",secDesc:"Key modular sections of the platform designed for growth.",c1t:"Research Center",c1d:"Access research resources, articles, and information analysis tools.",c2t:"AI Tools",c2d:"A collection of intelligent tools to support research and content creation.",c3t:"Utility Tools",c3d:"Practical internet tools for everyday and professional tasks.",copy:"© 2026 Khosrou Afrooz. All rights reserved."}};
+let lang=localStorage.getItem("ka_lang")||"fa";
+function apply(){
+ const t=T[lang];
+ document.documentElement.lang=lang==="fa"?"fa":"en";
+ document.documentElement.dir=lang==="fa"?"rtl":"ltr";
+ Object.keys(t).forEach(k=>{const el=document.getElementById(k);if(el)el.textContent=t[k];});
+ document.getElementById("lang-toggle").textContent=lang==="fa"?"EN":"فا";
+}
+document.getElementById("lang-toggle").onclick=()=>{lang=lang==="fa"?"en":"fa";localStorage.setItem("ka_lang",lang);apply();};
+document.getElementById("menu-toggle").onclick=()=>{document.getElementById("mobile-nav").classList.toggle("open");};
+apply();
+</script>
+</body>
+</html>
