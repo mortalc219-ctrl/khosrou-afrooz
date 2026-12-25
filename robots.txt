@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mortalc219-ctrl.github.io/khosrou-afrooz/sitemap.xml
