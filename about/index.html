@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="درباره پلتفرم خسرو افروز" />
+  <meta name="theme-color" content="#0B0F1A" />
+  <title>درباره ما | خسرو افروز</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/main.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="../" class="logo"><span class="logo-mark">خ</span><span data-i18n="siteName">خسرو افروز</span></a>
+      <nav class="nav-desktop">
+        <a href="../" class="nav-link" data-i18n="nav_home">خانه</a>
+        <a href="../research/" class="nav-link" data-i18n="nav_research">پژوهش</a>
+        <a href="../ai-tools/" class="nav-link" data-i18n="nav_ai">ابزارهای هوش مصنوعی</a>
+        <a href="../tools/" class="nav-link" data-i18n="nav_tools">ابزارها</a>
+        <a href="../about/" class="nav-link active" data-i18n="nav_about">درباره ما</a>
+      </nav>
+      <div class="header-actions">
+        <button id="lang-toggle" class="lang-btn" onclick="toggleLanguage()">EN</button>
+        <button id="menu-toggle" class="menu-toggle" aria-label="منو" aria-expanded="false">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <nav id="mobile-nav" class="mobile-nav">
+    <a href="../" class="nav-link" data-i18n="nav_home">خانه</a>
+    <a href="../research/" class="nav-link" data-i18n="nav_research">پژوهش</a>
+    <a href="../ai-tools/" class="nav-link" data-i18n="nav_ai">ابزارهای هوش مصنوعی</a>
+    <a href="../tools/" class="nav-link" data-i18n="nav_tools">ابزارها</a>
+    <a href="../about/" class="nav-link" data-i18n="nav_about">درباره ما</a>
+  </nav>
+  <main>
+    <section class="hero" style="padding-block:var(--space-12) var(--space-8)">
+      <div class="container">
+        <h1 data-i18n="nav_about">درباره ما</h1>
+        <p class="hero-desc" data-i18n="about_intro">خسرو افروز یک پلتفرم در حال رشد است با هدف ایجاد فضای یکپارچه برای پژوهش، فناوری، دانش دیجیتال و ابزارهای هوشمند.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container" style="max-width:720px">
+        <div class="card" style="margin-bottom:var(--space-6)">
+          <h3 data-i18n="about_mission_title">ماموریت</h3>
+          <p data-i18n="about_mission" style="margin-bottom:0">فراهم‌کردن دسترسی ساده، امن و رایگان به ابزارها و منابع دانش برای کاربران فارسی‌زبان و انگلیسی‌زبان، با اولویت موبایل و هزینه پایین.</p>
+        </div>
+        <div class="card">
+          <h3 data-i18n="about_version_title">نسخه فعلی</h3>
+          <p data-i18n="about_version" style="margin-bottom:0">نسخه ۰٫۲ آلفا — صفحه اصلی و ساختار صفحات داخلی آماده است.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="border:none;margin:0;padding:0">
+        <p data-i18n="footer_copy">© ۱۴۰۴ خسرو افروز. تمامی حقوق محفوظ است.</p>
+      </div>
+    </div>
+  </footer>
+  <script src="../js/i18n.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>
